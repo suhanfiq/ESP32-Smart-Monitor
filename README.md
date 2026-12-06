@@ -6,8 +6,9 @@ Proyek IoT sederhana: ESP32 membaca **suhu**, **kelembapan**, dan **gerakan**, l
 
 ![Dashboard Blynk](Layout.png)
 
-## Cuplikan
-Video demo:
+## Video Demonstrasi
+
+[▶ Tonton Video Demonstrasi](Smart Monitor Demo.mp4)
 
 ## Fitur
 
@@ -45,7 +46,7 @@ Detail lengkap ada di `diagram.json`.
 
    | Pin | Nama | Tipe | Min | Max | Satuan |
    |---|---|---|---|---|---|
-   | V0 | Suhu | Double | 0 | 50 | °C |
+   | V0 | Suhu | Double | -40 | 80 | °C |
    | V1 | Lembap | Double | 0 | 100 | % |
    | V2 | Gerak | Integer | 0 | 1 | - |
 
