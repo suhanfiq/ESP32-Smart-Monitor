@@ -5,9 +5,7 @@ Proyek IoT sederhana: ESP32 membaca **suhu**, **kelembapan**, dan **gerakan**, l
 > **Status:** diuji di simulator [Wokwi](https://wokwi.com). Versi hardware fisik belum diuji.
 
 ## Cuplikan
-7B52F318D8-F027-4B58-832F-1B33EF53E116%7D.png
-
-![Dashboard Blynk](docs/dashboard.png)
+![Dashboard Blynk](Layout.png)
 
 Video demo: <!-- tempel link video di sini -->
 
