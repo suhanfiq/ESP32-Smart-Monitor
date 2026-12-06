@@ -8,7 +8,7 @@ Proyek IoT sederhana: ESP32 membaca **suhu**, **kelembapan**, dan **gerakan**, l
 
 ## Video Demonstrasi
 
-[▶ Tonton Video Demonstrasi](./smart-monitor-demo.mp4)
+[[▶ Tonton Video Demonstrasi](./smart-monitor-demo.mp4)](https://github.com/suhanfiq/ESP32-Smart-Monitor/issues/1#issue-6827814556)
 
 ## Fitur
 
