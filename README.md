@@ -3,11 +3,10 @@
 Proyek IoT sederhana: ESP32 membaca **suhu**, **kelembapan**, dan **gerakan**, lalu mengirimkannya ke dashboard **Blynk** secara real-time lewat WiFi.
 
 > **Status:** diuji di simulator [Wokwi](https://wokwi.com). Versi hardware fisik belum diuji.
-
-## Cuplikan
 ![Dashboard Blynk](Layout.png)
 
-Video demo: <!-- tempel link video di sini -->
+## Cuplikan
+Video demo:
 
 ## Fitur
 
